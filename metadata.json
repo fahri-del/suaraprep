@@ -1,0 +1,6 @@
+{
+  "name": "SuaraPrep",
+  "description": "Platform latihan bicara & simulasi speaking interaktif dengan 6 karakter AI ekspresif, panggilan suara langsung full-duplex, topik Spasial, Lingkungan, Geografi, hingga kehidupan sehari-hari, serta pemancing obrolan otomatis dalam Bahasa Indonesia.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
